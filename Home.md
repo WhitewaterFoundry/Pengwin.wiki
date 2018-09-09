@@ -1,5 +1,17 @@
 ## WLinux wiki
 
+###
+
+**How do you pronounce "WLinux"?**
+
+Either "Wa-Linux" or the letter "W"-"Linux".
+
+**How can you charge for this, I thought Linux was free software/open source?**
+
+Free software and open source does not mean you cannot charge for redistribution. Take it from the [Free Software Foundation](https://www.gnu.org/philosophy/selling.en.html), curators of the GNU project and author of the GPL. WLinux fully complies with the GPL and other [applicable licenses](https://github.com/WhitewaterFoundry/WLinux/blob/master/LICENSE.md) by providing the source code for our app. You are free to build WLinux from the source yourself or fork it into your own project.
+
+WLinux offers a paid version of the app through the Microsoft Store. The proceeds from this are used to fund features sought by our user community. In much the same way commercial customers of Canonical improve Ubuntu whose fixes and features then get upstreamed to Debian. We are firm believers in open source and collaboration.
+
 ### Setup
 
 **1. Installing from Microsoft Store.**

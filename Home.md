@@ -1,6 +1,6 @@
 ## WLinux wiki
 
-###
+### Frequently Asked Questions
 
 **How do you pronounce "WLinux"?**
 
@@ -12,33 +12,29 @@ Free software and open source does not mean you cannot charge for redistribution
 
 WLinux offers a paid version of the app through the Microsoft Store. The proceeds from this are used to fund features sought by our user community. In much the same way commercial customers of Canonical improve Ubuntu whose fixes and features then get upstreamed to Debian. We are firm believers in open source and collaboration.
 
-### Setup
+### Installation and Setup
 
 **1. Installing from Microsoft Store.**
 
 See [Windows 10 Installation Guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10#install-your-linux-distribution-of-choice) from Microsoft.com.
 
-**2. Building from source.**
+**2. Initial setup:**
 
-See [BUILDING.md](https://github.com/WhitewaterFoundry/WLinux/blob/master/BUILDING.md).
-
-**3. Initial setup:**
-
-**3.1. Creating a UNIX user.**
+**2.1. Creating a UNIX user.**
 
 See [Initializing a newly installed distro](https://docs.microsoft.com/en-us/windows/wsl/initialize-distro) from Microsoft.com.
 
-**3.2. The shell.**
+**2.2. The shell.**
 
 See [The Bash Guide](https://guide.bash.academy/).
 
-**3.3 Installing packages.**
+**2.3 Installing packages.**
 
 See [Debian package management](https://www.debian.org/doc/manuals/debian-reference/ch02.en.html#_debian_package_management_prerequisites) from the Debian project.
 
 ### Additional Tasks
 
-**4.1. Using GUI apps.**
+**3.1. Using GUI apps.**
 
 1. Install, configure, and run X client on Windows 10. [X410](http://afflnk.microsoft.com/c/1291904/459838/7593?prodsku=9NLP712ZMN9Q&u=https%3A%2F%2Fwww.microsoft.com%2Fen-us%2Fstore%2Fp%2Fx410%2F9NLP712ZMN9Q) is recommended.
 
@@ -50,6 +46,10 @@ See [Debian package management](https://www.debian.org/doc/manuals/debian-refere
 
 `gedit`
 
-**4.2. Accessing C:**
+**3.2. Accessing C:**
 
 C:\ is mounted under /mnt/C/
+
+### Building
+
+See [BUILDING.md](https://github.com/WhitewaterFoundry/WLinux/blob/master/BUILDING.md).

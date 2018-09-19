@@ -50,6 +50,10 @@ See [Debian package management](https://www.debian.org/doc/manuals/debian-refere
 
 C:\ is mounted under /mnt/C/
 
+**3.3. Changing Default Shell:**
+
+`chsh -s $(which zsh)`
+
 ### Building
 
 See [BUILDING.md](https://github.com/WhitewaterFoundry/WLinux/blob/master/BUILDING.md).

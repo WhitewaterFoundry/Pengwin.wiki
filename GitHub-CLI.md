@@ -16,4 +16,4 @@ Go to any of your cloned repositories and for example type:
 
 `gh pr list`
 
-For more information: `https://cli.github.com/manual/`
+For more information: (https://cli.github.com/manual)

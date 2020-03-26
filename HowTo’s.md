@@ -8,3 +8,5 @@ We'll be posting such information here for your convenience and will be filled m
 * [GitHub CLI](GitHub-CLI)
 ### General tools
 * [Install apt-add-repository in Pengwin](Install-apt-add-repository-in-Pengwin)
+### IDEs
+* 

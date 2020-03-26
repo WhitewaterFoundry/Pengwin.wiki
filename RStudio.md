@@ -65,4 +65,4 @@ Restart terminal (twice, if prompted)
 ### Launch RStudio
 **Open Pengwin terminal and enter `rstudio`**
 
-Author: @Kalaschnik
+Author: @Kalaschnik [Steven Kalinke](https://gist.github.com/Kalaschnik)

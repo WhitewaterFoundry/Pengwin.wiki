@@ -4,9 +4,12 @@ We'll be posting such information here for your convenience and will be filled m
 
 # AVAILABLE TOPICS
 ## Developer tools
+
 ### Commandline utilities
 * [GitHub CLI](GitHub-CLI)
+
 ### General tools
 * [Install apt-add-repository in Pengwin](Install-apt-add-repository-in-Pengwin)
+
 ### IDEs
 * [RStudio](RStudio)

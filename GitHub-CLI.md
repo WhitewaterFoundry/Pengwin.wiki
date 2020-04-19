@@ -6,14 +6,17 @@ Assuming that you downloaded the file in your Downloads folder:
 
 `cd ~/winhome/Downloads` or change to the directory where you downloaded it.
 
-Then
+Install the downloaded file
 
-`sudo dpkg -i gh_*_linux_amd64.deb` install the downloaded file
-
-`gh help`
+```
+sudo dpkg -i gh_*_linux_amd64.deb
+gh help
+```
 
 Go to any of your cloned repositories and for example type:
 
-`gh pr list`
+```
+gh pr list
+```
 
 For more information: (https://cli.github.com/manual)

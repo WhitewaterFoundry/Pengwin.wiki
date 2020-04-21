@@ -45,12 +45,14 @@
 3. `sudo dpkg -i rstudio-1.2.5033-amd64.deb`
 4. If you get an error, try running step 2 again, and then step 3. I don’t know why, but that worked for me, after step 3 initially raised an error.
 
-### Install other GUI dependencies
+~~### Install other GUI dependencies~~
 
-1. `sudo apt install libnss3`
-2. `sudo apt install libegl1-mesa`
+~~1. `sudo apt install libnss3`~~
+~~2. `sudo apt install libegl1-mesa`~~
 
-Restart terminal (twice, if prompted)
+~~Restart terminal (twice, if prompted)~~
+
+These two packages were added in [355a245](https://github.com/WhitewaterFoundry/pengwin-setup/commit/355a245fe859b55bd4004f539ef2f16183168b87). You don’t need to install these anymore.
 
 
 ### Install X410

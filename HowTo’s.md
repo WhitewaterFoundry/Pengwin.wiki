@@ -15,4 +15,5 @@ We'll be posting such information here for your convenience and will be filled m
 
 ### IDEs
 * [RStudio](RStudio)
+* [IntelliJ 2021 Java on WSL2](IntelliJ-2021-Java)
 

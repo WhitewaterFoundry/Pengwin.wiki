@@ -14,9 +14,7 @@ $ pengwin-setup update
 $ pengwin-setup install PROGRAMMING JAVA
 $ source /etc/profile.d/sdkman.sh
 ```
-
 2. List the JVM available and install one of them or simply install the default one.
-
 ```bash
 $ sdk list java
 $ sdk install java 11.0.3.hs-adpt # For example
@@ -31,17 +29,12 @@ $ sdk install java
 
 1. Create a new Java project. You can choose Java, Gradle, or Maven.
 2. Choose the just installed JDK from the drop-down
-
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/cc0ea3bd-76b5-44e3-ac80-6724240668c1.png)
-
 3. Remember to create the project in Pengwin home: \\wsl$\WLinux\home\user
-
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/c7cdb4c4-25ff-4025-91e0-c5ffb9eabd98.png)
-
 4. Open Pengwin again and change the permissions on the project. This step should not be necessary when IntelliJ 2021.1 gets released.
-
-`$ sudo chown user:user -R ${HOME}/untitled`
-
+```bash
+$ sudo chown user:user -R ${HOME}/untitled
+```
 5. Now refresh the Gradle project (or maven) in IntelliJ and you are ready to start coding, at the IO speed of Linux on Windows:
-
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/6c9c5ca3-329a-4f31-ad70-fa59e091bf62.png)

@@ -24,7 +24,6 @@ Or the default
 $ sdk install java
 ```
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/1057abb5-bb6d-4d01-830f-b6a72338d233%5B1%5D.png)
-
 # Create a new project in IntelliJ
 
 1. Create a new Java project. You can choose Java, Gradle, or Maven.
@@ -34,3 +33,16 @@ $ sdk install java
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/c7cdb4c4-25ff-4025-91e0-c5ffb9eabd98.png)
 5. Now refresh the Gradle project (or maven) in IntelliJ and you are ready to start coding, at the IO speed of Linux on Windows:
 ![](https://github.com/WhitewaterFoundry/Pengwin/raw/master/docs/images/6c9c5ca3-329a-4f31-ad70-fa59e091bf62.png)
+
+# Additional instructions for Maven
+Maven needs some more tweaks:
+
+1. If you haven't installed java from apt, create a symbolic link from the default path
+```bash
+$ sudo ln -s "$(which java)" /usr/bin/java
+$ sudo ln -s "$(which javac)" /usr/bin/javac
+```
+2. Install Maven using SDKMAN
+```bash
+$ sdk install maven
+```

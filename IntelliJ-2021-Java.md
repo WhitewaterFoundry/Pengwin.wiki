@@ -46,3 +46,12 @@ $ sudo ln -s "$(which javac)" /usr/bin/javac
 ```bash
 $ sdk install maven
 ```
+# Permission problems
+
+Sometimes IntelliJ creates the project and its own cache directory as root, and then itself fails due to permission problems. To fix that execute:
+
+```bash
+$ cd
+$ sudo chown user:user -R .cache # Replace 'user' by your username
+$ sudo chown user:user -R untitled # Replace 'user' by your username and 'untitled' by your project folder
+```
